@@ -60,18 +60,18 @@ You have to configure the basic things, at least vga scaler mode in order to see
 
 [Recommended DE1-SoC MiSTer.ini](https://github.com/MiSTer-DE1-SoC/Main_MiSTer/blob/master/MiSTer.ini)
 
-[MiSter.ini wiki page]()
+[MiSter.ini wiki page](https://github.com/MiSTer-DE1-SoC/Menu_MiSTer/wiki/Configuration-Files)
 
 
 **6. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing menu.rbf file**
 
-Download the latest [Menu Core](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer) to the MiSTer_Data windows partition of your Micro SD card and rename the release file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing menu.rbf file on the SD Card.
+Download the latest [Menu Core](https://github.com/MiSTer-DE1-SoC/Menu_MiSTer) to the MiSTer_Data windows partition of your Micro SD card and rename the release file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing menu.rbf file on the SD Card.
 
-**7. Download the wished DE10-standard compatible Cores and copy to the memory card partition**
+**7. Download the wished DE1-SoC compatible Cores and copy to the memory card partition**
 
 You can find core list on the right sidebar box.
 
-[DE10-Standard ported Cores](https://github.com/MiSTer-DE10-Standard/Main_MiSTer/wiki/_Sidebar)
+[DE1-SoC ported Cores](https://github.com/MiSTer-DE1-SoC/Menu_MiSTer/wiki/_Sidebar)
 
 
 This project brought to you by
